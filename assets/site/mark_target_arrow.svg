@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-102 -102 204 204" width="512" height="512" color="#d9dce3" role="img" aria-labelledby="rdr-title">
+  <title id="rdr-title">DJGuita's RaD-AiR: a target struck by an arrow whose shaft is a sound wave</title>
+  <!-- units: percent of the target radius; 0,0 is the bullseye. One colour: currentColor (set color on the svg or a parent).
+       Re-drawn as clean geometry from fdv_avatar_A by make_radair_hero.py; edit the numbers there, not here. -->
+  <defs>
+    <!-- the gap: wherever the arrow and its fletching cross a ring, the ring stops short -->
+    <mask id="rdr-gap" maskUnits="userSpaceOnUse" x="-102" y="-102" width="204" height="204">
+      <rect x="-102" y="-102" width="204" height="204" fill="#fff"/>
+      <circle r="5.1" fill="#000"/>
+      <g transform="rotate(-45)" stroke="#000" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M-83.1 0 L-53.5 0 L-48.1 -9.2 L-44.6 8.3 L-38.3 -17 L-35.4 10.5 L-28.4 -8.6 L-24.4 7.8 L-19.2 0 L0 0" fill="none" stroke-width="8.66"/>
+        <path d="M-87.7 -9.5 L-83.8 -9.5 L-79.3 -6.1 L-81 -9.5 L-78.1 -9.5 L-73.7 -6.1 L-75 -9.5 L-71.2 -9.5 L-66.4 -3.1 L-82.2 -3.1 Z M-87.7 9.5 L-83.8 9.5 L-79.3 6.1 L-81 9.5 L-78.1 9.5 L-73.7 6.1 L-75 9.5 L-71.2 9.5 L-66.4 3.1 L-82.2 3.1 Z" fill="#000" stroke-width="6"/>
+      </g>
+    </mask>
+  </defs>
+  <!-- the target -->
+  <g fill="none" stroke="currentColor" mask="url(#rdr-gap)">
+    <circle r="11.1" fill="currentColor" stroke="none"/>
+    <circle r="26.85" stroke-width="11.5"/>
+    <circle r="50.25" stroke-width="13.9"/>
+    <circle r="63.75" stroke-width="3.3"/>
+    <circle r="71.75" stroke-width="3.1"/>
+    <circle r="80.7" stroke-width="1.2"/>
+    <circle r="88" stroke-width="1"/>
+    <circle r="97.55" stroke-width="4.9"/>
+  </g>
+  <!-- the arrow, drawn flat (nock left, point at the bullseye) and turned in from the lower left -->
+  <g transform="rotate(-45)">
+    <path d="M-83.1 0 L-53.5 0 L-48.1 -9.2 L-44.6 8.3 L-38.3 -17 L-35.4 10.5 L-28.4 -8.6 L-24.4 7.8 L-19.2 0 L0 0" fill="none" stroke="currentColor" stroke-width="2.96" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M-87.7 -9.5 L-83.8 -9.5 L-79.3 -6.1 L-81 -9.5 L-78.1 -9.5 L-73.7 -6.1 L-75 -9.5 L-71.2 -9.5 L-66.4 -3.1 L-82.2 -3.1 Z M-87.7 9.5 L-83.8 9.5 L-79.3 6.1 L-81 9.5 L-78.1 9.5 L-73.7 6.1 L-75 9.5 L-71.2 9.5 L-66.4 3.1 L-82.2 3.1 Z" fill="currentColor"/>
+  </g>
+</svg>
